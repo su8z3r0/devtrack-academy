@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Sub-repos (hanno i loro .git)
+tracker/
+english-coach/
+terminal/
+
+# Claude
+.claude/
+
+# Playwright MCP
+.playwright-mcp/
